@@ -1,0 +1,23 @@
+-- ============================================================================
+-- Arquivo: database/05_functions.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Armazenar as funções e/ou procedimentos armazenados (PL/pgSQL) no banco
+--   de dados, especificamente:
+--     1. Função para criação de reserva (validando regras de negócio e
+--        retornando a reserva criada).
+--     2. Função para cancelamento de reserva (alterando status para
+--        'CANCELADA' de forma segura).
+--     3. Função para cálculo de taxa de ocupação de salas/laboratórios
+--        em determinado período.
+--
+-- Dependências esperadas:
+--   - 02_types.sql (tipo status_reserva)
+--   - 03_tables.sql (tabelas usuario, sala, reserva)
+--   - 04_constraints.sql (restrição reserva_sem_sobreposicao)
+--
+-- Nenhuma função foi implementada neste arquivo até o momento.
+-- ============================================================================

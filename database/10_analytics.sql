@@ -1,0 +1,17 @@
+-- ============================================================================
+-- Arquivo: database/10_analytics.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Reunir cinco consultas analíticas em SQL puro para avaliação de métricas
+--   do sistema (ex.: ranking de salas mais reservadas, taxa de ocupação por
+--   período/tipo de sala, cancelamentos por usuário ou período, horários de
+--   pico e recursos mais demandados).
+--
+-- Também servirá de referência para medição de desempenho antes e depois
+-- da indexação (08_indexes.sql) com EXPLAIN ANALYZE.
+--
+-- Nenhuma consulta analítica foi implementada neste arquivo até o momento.
+-- ============================================================================

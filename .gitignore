@@ -1,0 +1,29 @@
+# ============================================================================
+# .gitignore - Sistema de Reserva de Salas e Laboratórios
+# Arquivos e diretórios que NÃO devem ser versionados no Git / GitHub.
+# Observação: arquivos .sql e .md DEVEM ser versionados normalmente.
+# ============================================================================
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Variáveis de ambiente e credenciais locais (ex.: senha do PostgreSQL)
+.env
+.env.*
+
+# Arquivos temporários de editores e do sistema operacional
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

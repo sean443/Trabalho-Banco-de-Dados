@@ -1,0 +1,21 @@
+-- ============================================================================
+-- Arquivo: database/06_triggers.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Definir as trigger functions e os triggers responsáveis por:
+--     1. Auditoria automática na tabela log_reserva (registrando INSERT e
+--        UPDATE relevantes com dados_antigos e dados_novos em formato JSONB).
+--     2. Validações adicionais de regras de negócio no banco de dados
+--        (por exemplo: impedir reserva em sala inativa, validar capacidade da
+--        sala em relação à quantidade_pessoas, proteger histórico de alterações
+--        indevidas).
+--
+-- Dependências esperadas:
+--   - 03_tables.sql (tabelas sala, reserva, log_reserva)
+--   - 05_functions.sql (caso compartilhem lógica auxiliar)
+--
+-- Nenhum trigger foi implementado neste arquivo até o momento.
+-- ============================================================================

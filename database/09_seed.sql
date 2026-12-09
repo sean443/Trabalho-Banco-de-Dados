@@ -1,0 +1,20 @@
+-- ============================================================================
+-- Arquivo: database/09_seed.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Popular o banco de dados com massa de dados inicial e sintética para
+--   testes funcionais e testes de desempenho:
+--     1. Carga inicial de usuários, salas, recursos e associações sala_recurso.
+--     2. Geração automatizada de pelo menos 10.000 reservas consistentes
+--        (respeitando capacidade e ausência de sobreposição entre reservas
+--        ativas).
+--
+-- Dependências esperadas:
+--   - Todos os objetos estruturais anteriores (01 a 08).
+--
+-- Nenhum dado inicial ou script de carga foi implementado neste arquivo
+-- até o momento.
+-- ============================================================================

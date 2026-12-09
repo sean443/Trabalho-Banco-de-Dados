@@ -1,0 +1,7 @@
+# Dependências do projeto Sistema de Reserva de Salas e Laboratórios
+# Banco de dados: PostgreSQL 18 | Acesso: SQL puro (sem ORM)
+#
+# psycopg[binary] instala o driver psycopg versão 3 junto com a biblioteca
+# binária libpq pré-compilada, evitando problemas de compilação no Windows.
+# Obs.: ainda não instalado no ambiente (etapa futura de configuração do .venv).
+psycopg[binary]>=3.2,<4.0

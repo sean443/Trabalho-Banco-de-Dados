@@ -1,0 +1,18 @@
+-- ============================================================================
+-- Arquivo: database/11_permissions.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Configurar roles (papéis) e permissões (GRANT / REVOKE) no PostgreSQL
+--   seguindo o princípio do menor privilégio, definindo exatamente o que o
+--   usuário/role da aplicação Python pode ler, inserir, atualizar ou
+--   executar no banco reservas_salas.
+--
+-- Dependências esperadas:
+--   - Tabelas (03_tables.sql), funções (05_functions.sql) e views
+--     (07_views.sql) já criadas antes da atribuição de privilégios.
+--
+-- Nenhuma role ou permissão foi implementada neste arquivo até o momento.
+-- ============================================================================

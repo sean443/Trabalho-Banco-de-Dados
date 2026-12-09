@@ -1,0 +1,22 @@
+-- ============================================================================
+-- Arquivo: database/08_indexes.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Criar índices adicionais para otimização de desempenho de consultas e
+--   relatórios, considerando especialmente o crescimento da base (10.000+
+--   reservas) e análise de planos de execução (EXPLAIN ANALYZE).
+--
+-- Exemplos de alvos futuros:
+--   - Índices em chaves estrangeiras frequentemente usadas em JOINs e filtros
+--     (ex.: reserva(usuario_id), reserva(sala_id), log_reserva(reserva_id)).
+--   - Índices compostos ou parciais conforme padrão das consultas analíticas.
+--   - Índice na materialized view de ocupação mensal, se necessário.
+--
+-- Observação: o índice GiST associado à constraint reserva_sem_sobreposicao
+-- já é criado automaticamente pelo PostgreSQL em 04_constraints.sql.
+--
+-- Nenhum índice adicional foi implementado neste arquivo até o momento.
+-- ============================================================================

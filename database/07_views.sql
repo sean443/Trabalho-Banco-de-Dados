@@ -1,0 +1,21 @@
+-- ============================================================================
+-- Arquivo: database/07_views.sql
+-- Projeto: Sistema de Reserva de Salas e Laboratórios (reservas_salas)
+-- Estado: PENDENTE DE IMPLEMENTAÇÃO (estrutura reservada).
+-- ============================================================================
+--
+-- Finalidade futura deste arquivo:
+--   Criar visões (Views) e visões materializadas (Materialized Views) para
+--   facilitar consultas recorrentes e relatórios gerenciais:
+--     1. View de agenda de salas (exibindo reservas com dados de sala e
+--        usuário de forma legível).
+--     2. View de reservas por usuário (histórico e reservas ativas por pessoa).
+--     3. Materialized View de ocupação mensal das salas/laboratórios para
+--        consultas analíticas rápidas.
+--
+-- Dependências esperadas:
+--   - 03_tables.sql (tabelas usuario, sala, reserva)
+--   - 05_functions.sql (caso a view utilize função de taxa de ocupação)
+--
+-- Nenhuma view ou materialized view foi implementada neste arquivo até o momento.
+-- ============================================================================
